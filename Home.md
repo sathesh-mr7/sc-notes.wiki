@@ -15,8 +15,7 @@ The primary purpose of this application is to provide a convenient and efficient
 * **Deployment:** [CI/CD Pipeline Tool] (e.g., Jenkins, CircleCI, GitHub Actions)
 
 ## 3. System Architecture
-
-![system design](https://github.com/user-attachments/assets/d307d9b9-e268-4847-9b3a-17f57c318ab9)
+![system design-v2](https://github.com/user-attachments/assets/6eab6cd4-41f4-40b6-ac57-3c1658fbb10d)
 
 ## 4. Features
 
