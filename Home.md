@@ -16,7 +16,7 @@ The primary purpose of this application is to provide a convenient and efficient
 
 ## 3. System Architecture
 
-[Insert a diagram illustrating the application's architecture, including components, data flow, and interactions with local storage.]
+![system design](https://github.com/user-attachments/assets/d307d9b9-e268-4847-9b3a-17f57c318ab9)
 
 ## 4. Features
 
@@ -51,7 +51,7 @@ The primary purpose of this application is to provide a convenient and efficient
 * **Browser:** Chrome or Firefox
 
 ## 6. Deployment
-[Describe the deployment process, including steps for building the application, configuring the server, and deploying to the target environment.]
+-- Yet to Come --
 
 ## 7. Future Enhancements
 * **Cloud Synchronization:** Implement cloud synchronization to allow users to access their notes from multiple devices.
@@ -66,10 +66,7 @@ The primary purpose of this application is to provide a convenient and efficient
 * **Note Filtering:** Implement filters to sort and categorize notes based on various criteria, such as tags, creation date, or folder.
 
 ## 8. Troubleshooting
-[Provide troubleshooting tips for common issues, such as errors during installation, deployment, or usage.]
-
-## 9. Contact Information
-[Include contact information for support or further inquiries.]
+-- Yet to come --
 
 **Additional Considerations:**
 * **Accessibility:** Ensure the application is accessible to users with disabilities by following accessibility guidelines (e.g., WCAG).
